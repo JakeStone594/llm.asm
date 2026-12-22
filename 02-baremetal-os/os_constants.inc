@@ -94,6 +94,7 @@
 %define PIT_CMD             0x43
 %define PIT_PORT_B          0x61
 %define PIT_FREQ_HZ         1193182
+%define PIT_STALL_CYCLES    0x40000000      ; ~0.4 s at 2.6 GHz; the longest real wait is 42 ms
 
 ; --- Local APIC MMIO ---
 %define APIC_DEFAULT_BASE   0xFEE00000
